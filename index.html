@@ -3,25 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seharian di Bandung — Belanja, Makan &amp; Hiburan (10:00–19:00)</title>
-<meta name="description" content="Itinerary sehari di Bandung 10 pagi sampai 7 malam: factory outlet, mall, kuliner khas, bowling, museum foto, sampai makan malam.">
+<title>Ngopi &amp; Makan Seharian di Bandung — 10:00 s/d 19:00</title>
+<meta name="description" content="Itinerary ngopi dan makan di Bandung dari jam 10 pagi sampai 7 malam — mulai dari Masagi Koffee, lalu selang-seling cafe dan tempat makan khas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#1e2228;
-  --ink-soft:#5b6472;
-  --paper:#f6f7f9;
+  --ink:#1f1a16;
+  --ink-soft:#5f564d;
+  --paper:#faf7f2;
   --card:#ffffff;
-  --brand:#243b53;
-  --brand-2:#33546d;
-  --line:#e4e8ee;
-  --chip:#eef2f6;
+  --brand:#3d2c1f;
+  --brand-2:#5c4632;
+  --line:#e8ddd0;
+  --chip:#f1e8dc;
+  --coffee:#7a5230;
   --food:#c9793a;
-  --fashion:#b5566f;
-  --mall:#2f8f83;
-  --fun:#3a6ea5;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -31,7 +29,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .wrap{max-width:880px;margin:0 auto;padding:0 20px 72px}
 
 /* HERO */
-.hero{background:linear-gradient(150deg,#1b2a3a 0%,#243b53 50%,#33546d 100%);
+.hero{background:linear-gradient(150deg,#2a1e14 0%,#3d2c1f 50%,#6b4a2e 100%);
   color:#fff;padding:56px 20px 46px;text-align:center;border-bottom:5px solid #d9a441}
 .hero .kicker{letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:600;opacity:.85;margin:0 0 14px}
 .hero h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(26px,5.6vw,44px);line-height:1.12;margin:0 0 8px;font-weight:700}
@@ -45,7 +43,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;
   margin:-26px auto 0;max-width:840px;padding:0 20px;position:relative;z-index:2}
 .fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;
-  box-shadow:0 8px 22px -16px rgba(36,59,83,.6)}
+  box-shadow:0 8px 22px -16px rgba(61,44,31,.6)}
 .fact b{display:block;font-size:13px;color:var(--ink-soft);font-weight:500}
 .fact span{font-size:15px;font-weight:700;color:var(--brand)}
 
@@ -60,16 +58,14 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .dot{position:absolute;left:20px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
   display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;border:3px solid var(--paper);box-shadow:0 0 0 2px #d9a441}
 .card{background:var(--card);border:1px solid var(--line);border-left:4px solid #d9a441;border-radius:14px;padding:18px 20px;
-  box-shadow:0 10px 26px -20px rgba(36,59,83,.7);transition:transform .15s ease,box-shadow .15s ease}
-.card:hover{transform:translateY(-2px);box-shadow:0 16px 30px -20px rgba(36,59,83,.8)}
+  box-shadow:0 10px 26px -20px rgba(61,44,31,.7);transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 16px 30px -20px rgba(61,44,31,.8)}
 .row-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:2px}
 .time{display:inline-block;background:var(--chip);color:var(--brand);font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
 .cat{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.05em;padding:4px 11px;border-radius:999px;color:#fff}
 .cat .led{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.85)}
+.cat.coffee{background:var(--coffee)}
 .cat.food{background:var(--food)}
-.cat.fashion{background:var(--fashion)}
-.cat.mall{background:var(--mall)}
-.cat.fun{background:var(--fun)}
 .card h3{font-family:"Playfair Display",Georgia,serif;font-size:20px;margin:12px 0 2px;color:var(--brand)}
 .area{color:var(--ink-soft);font-size:13.5px;font-weight:600;margin-bottom:10px}
 .card p{margin:0 0 12px;font-size:15px}
@@ -80,7 +76,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .meta .row b{color:var(--ink-soft);font-weight:600;min-width:104px;flex-shrink:0}
 .map{display:inline-flex;align-items:center;gap:7px;background:var(--brand);color:#fff;text-decoration:none;
   font-weight:600;font-size:13.5px;padding:9px 15px;border-radius:10px}
-.map:hover{background:#16283a}
+.map:hover{background:#241a11}
 .map svg{width:15px;height:15px}
 
 /* BOXES */
@@ -89,7 +85,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .tips ul{margin:0;padding-left:18px}
 .tips li{margin-bottom:9px;font-size:14.5px}
 
-.alt{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.alt{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:14px}
 .alt-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .alt-card h4{margin:0 0 6px;color:var(--brand);font-size:16px}
 .alt-card .zone{font-size:12px;color:var(--brand-2);font-weight:700;text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px}
@@ -101,7 +97,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .budget th,.budget td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
 .budget th{background:var(--chip);color:var(--brand);font-weight:700;font-size:13px}
 .budget td:last-child,.budget th:last-child{text-align:right;white-space:nowrap}
-.budget tfoot td{font-weight:700;color:var(--brand);background:#fafbfc}
+.budget tfoot td{font-weight:700;color:var(--brand);background:#fdfbf8}
 .budget tfoot tr:last-child td{border-bottom:none}
 
 footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:13px;text-align:center}
@@ -116,10 +112,10 @@ footer .src{margin-top:8px;font-size:12px;opacity:.8}
   .meta .row b{min-width:0}
 }
 @media print{
-  .hero{background:#243b53 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .hero{background:#3d2c1f !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .cat{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .card,.fact,.tips,.alt-card,.budget{break-inside:avoid}
-  .map{background:#243b53 !important}
+  .map{background:#3d2c1f !important}
 }
 </style>
 </head>
@@ -127,9 +123,9 @@ footer .src{margin-top:8px;font-size:12px;opacity:.8}
 
 <header class="hero">
   <p class="kicker">Itinerary Sehari · Bandung</p>
-  <h1>Seharian di Bandung</h1>
+  <h1>Ngopi &amp; Makan Seharian di Bandung</h1>
   <p class="big-time">10:00 → 19:00</p>
-  <p>Satu hari penuh, enam tempat, empat jenis aktivitas — belanja fashion di factory outlet, makan kuliner khas, jalan-jalan di mall, sampai hiburan (bowling &amp; museum foto).</p>
+  <p>Enam tempat, selang-seling: tiga kali ngopi di cafe pilihan, tiga kali makan kuliner khas. Dimulai dari Masagi Koffee di Ciumbuleuit.</p>
   <div class="badge">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
     10:00 pagi — 7:00 malam · 6 stop
@@ -139,34 +135,35 @@ footer .src{margin-top:8px;font-size:12px;opacity:.8}
 <div class="facts">
   <div class="fact"><b>Total durasi</b><span>± 9 jam</span></div>
   <div class="fact"><b>Jumlah stop</b><span>6 tempat</span></div>
-  <div class="fact"><b>Aktivitas</b><span>Belanja · Makan · Hiburan</span></div>
+  <div class="fact"><b>Pola</b><span>Ngopi ↔ Makan</span></div>
   <div class="fact"><b>Transport</b><span>Ojol / Grab</span></div>
 </div>
 
 <div class="wrap">
 
   <h2 class="sec-title">Rencana Perjalanan</h2>
-  <p class="sec-sub">Urutan disusun dari pusat kota ke arah utara supaya tidak bolak-balik. Tiap stop ada tombol peta ke lokasi aslinya.</p>
+  <p class="sec-sub">Mulai dari utara (Ciumbuleuit/Dago), lalu turun ke tengah kota. Polanya sengaja selang-seling supaya tiap habis ngopi ada jeda makan.</p>
 
   <div class="timeline">
 
-    <!-- 1 FASHION -->
+    <!-- 1 NGOPI -->
     <div class="stop">
       <div class="dot">1</div>
       <div class="card">
         <div class="row-top">
           <span class="time">10:00 – 11:15</span>
-          <span class="cat fashion"><span class="led"></span>Belanja Fashion</span>
+          <span class="cat coffee"><span class="led"></span>Ngopi</span>
         </div>
-        <h3>Factory Outlet Jalan Riau (Heritage &amp; Passion)</h3>
-        <div class="area">Jl. R.E. Martadinata No.63 &amp; No.36, Citarum, Bandung Wetan</div>
-        <p>Mulai hari dengan belanja. Sepanjang Jl. Riau (R.E. Martadinata) ada deretan factory outlet — Heritage (No.63) dan Passion (No.36) paling gampang dikunjungi karena berdekatan. Cocok buat cari pakaian branded &amp; lokal sekaligus siap-siap “kalap”.</p>
-        <div class="tags"><span class="tag">Factory outlet</span><span class="tag">Pakaian branded</span><span class="tag">Pusat kota</span></div>
+        <h3>Masagi Koffee</h3>
+        <div class="area">Jl. Gunung Kareumbi, Ciumbuleuit, Bandung</div>
+        <p>Titik pembuka: kopi pagi di tengah suasana hijau semi-outdoor, jauh dari hiruk-pikuk lalu lintas. Tenang dan asri — pas untuk start santai sebelum keliling kota.</p>
+        <div class="tags"><span class="tag">Semi-outdoor</span><span class="tag">Asri / tenang</span><span class="tag">Pembuka</span></div>
         <div class="meta">
-          <div class="row"><b>Alamat</b><span>Heritage FO — Jl. R.E. Martadinata No.63 · Passion FO — No.36</span></div>
-          <div class="row"><b>Jam buka</b><span>± 09:00 – 21:00 WIB (cek hari itu)</span></div>
+          <div class="row"><b>Vibes</b><span>Alam, hijau — favorit di konten “cafe aesthetic Bandung”</span></div>
+          <div class="row"><b>Jam buka</b><span>± 07:00 – 21:00 WIB (cek hari itu)</span></div>
+          <div class="row"><b>Kisaran</b><span>Rp50.000 – Rp75.000</span></div>
         </div>
-        <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Heritage%20Factory%20Outlet%20Jl.%20R.E.%20Martadinata%2063%20Bandung">
+        <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Masagi%20Koffee%20Bandung">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Buka lokasi
         </a>
       </div>
@@ -177,84 +174,84 @@ footer .src{margin-top:8px;font-size:12px;opacity:.8}
       <div class="dot">2</div>
       <div class="card">
         <div class="row-top">
-          <span class="time">11:30 – 12:45</span>
-          <span class="cat food"><span class="led"></span>Makan Siang</span>
+          <span class="time">11:30 – 12:40</span>
+          <span class="cat food"><span class="led"></span>Makan</span>
         </div>
-        <h3>Bijan Restoran Nusantara</h3>
-        <div class="area">Jl. Jawa No.54, Merdeka, Sumur Bandung</div>
-        <p>Jeda makan siang dengan masakan Nusantara — jaraknya dekat dari Jl. Riau, jadi tidak buang waktu. Suasana restoran nyaman, porsi pas untuk mengisi tenaga sebelum lanjut ke mall dan hiburan.</p>
-        <div class="tags"><span class="tag">Masakan Nusantara</span><span class="tag">Restoran</span><span class="tag">Dekat pusat kota</span></div>
+        <h3>Nasi Bancakan</h3>
+        <div class="area">Jl. Diponegoro No.25, Citarum, Bandung Wetan</div>
+        <p>Makan siang masakan Sunda — nasi bancakan dengan aneka lauk, dimakan bersama. Pilihan tepat untuk ngenalin temanmu ke rasa lokal, dengan porsi yang bisa diatur berdua.</p>
+        <div class="tags"><span class="tag">Masakan Sunda</span><span class="tag">Nasi bancakan</span><span class="tag">Khas Bandung</span></div>
         <div class="meta">
-          <div class="row"><b>Jarak</b><span>± 1,5 km dari factory outlet Jl. Riau</span></div>
+          <div class="row"><b>Jarak</b><span>± 10–15 menit ojol dari Masagi</span></div>
           <div class="row"><b>Estimasi</b><span>Rp40.000 – Rp80.000 / orang</span></div>
         </div>
-        <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Bijan%20Restoran%20Nusantara%20Jl.%20Jawa%2054%20Bandung">
+        <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Nasi%20Bancakan%20Jl.%20Diponegoro%2025%20Bandung">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Buka lokasi
         </a>
       </div>
     </div>
 
-    <!-- 3 MALL -->
+    <!-- 3 NGOPI -->
     <div class="stop">
       <div class="dot">3</div>
       <div class="card">
         <div class="row-top">
-          <span class="time">13:00 – 14:30</span>
-          <span class="cat mall"><span class="led"></span>Mall</span>
+          <span class="time">12:55 – 14:10</span>
+          <span class="cat coffee"><span class="led"></span>Ngopi</span>
         </div>
-        <h3>Bandung Indah Plaza (BIP)</h3>
-        <div class="area">Jl. Merdeka No.56, Citarum, Bandung Wetan</div>
-        <p>Mall klasik di pusat kota: belanja, santai, atau sekadar cuci mata. Di seberangnya ada <b>DSE Factory Outlet</b> (Jl. Merdeka No.39) — bisa sekalian mampir kalau tadi belum puas belanja fashion.</p>
-        <div class="tags"><span class="tag">Shopping</span><span class="tag">Food court</span><span class="tag">Bioskop</span></div>
+        <h3>1994 Coffee &amp; Creative Space</h3>
+        <div class="area">Area Dago, Bandung</div>
+        <p>Cafe viral dengan sudut foto dan spot sunset yang jadi langganan konten. Tempat kedua untuk ngopi — sekaligus tempat istirahat nyaman dengan suasana kreatif.</p>
+        <div class="tags"><span class="tag">Cafe viral</span><span class="tag">Creative space</span><span class="tag">Spot foto</span></div>
         <div class="meta">
-          <div class="row"><b>Bonus</b><span>DSE Factory Outlet di seberang — Jl. Merdeka No.39</span></div>
-          <div class="row"><b>Jam buka</b><span>± 10:00 – 21:00 WIB</span></div>
+          <div class="row"><b>Viral</b><span>± 448 rb views di TikTok (3 bulan terakhir)</span></div>
+          <div class="row"><b>Catatan</b><span>Ada cabang di Dago dan Naripan — cek yang terdekat</span></div>
         </div>
-        <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Bandung%20Indah%20Plaza%20Jl.%20Merdeka%2056%20Bandung">
+        <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=1994%20Coffee%20Creative%20Space%20Dago%20Bandung">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Buka lokasi
         </a>
       </div>
     </div>
 
-    <!-- 4 HIBURAN -->
+    <!-- 4 MAKAN -->
     <div class="stop">
       <div class="dot">4</div>
       <div class="card">
         <div class="row-top">
-          <span class="time">14:45 – 16:15</span>
-          <span class="cat fun"><span class="led"></span>Hiburan</span>
+          <span class="time">14:25 – 15:40</span>
+          <span class="cat food"><span class="led"></span>Makan</span>
         </div>
-        <h3>Siliwangi Bowling Center</h3>
-        <div class="area">Jl. Aceh No.66 lt.1, Merdeka, Sumur Bandung</div>
-        <p>Pecah kebosan dengan satu-dua game bowling — tempatnya di pusat kota, jadi tidak perlu jauh-jauh. Cocok buat temanmu yang mau aktivitas, bukan cuma duduk di cafe.</p>
-        <div class="tags"><span class="tag">Bowling</span><span class="tag">Aktivitas</span><span class="tag">Pusat kota</span></div>
+        <h3>Kedai Nyonya Rumah</h3>
+        <div class="area">Jl. Naripan No.92c, Kebon Pisang, Sumur Bandung</div>
+        <p>Ganti suasana ke masakan Peranakan (Nyonya) — rasa yang beda dari Sunda tadi. Lokasi di tengah kota, jadi pas sebagai jeda sebelum lanjut ngopi di Braga.</p>
+        <div class="tags"><span class="tag">Masakan Peranakan</span><span class="tag">Kedai</span><span class="tag">Tengah kota</span></div>
         <div class="meta">
-          <div class="row"><b>Estimasi</b><span>Rp40.000 – Rp80.000 / orang (per main)</span></div>
-          <div class="row"><b>Catatan</b><span>Sewa sepatu &amp; bola biasanya terpisah — cek di lokasi</span></div>
+          <div class="row"><b>Estimasi</b><span>Rp50.000 – Rp100.000 / orang</span></div>
+          <div class="row"><b>Catatan</b><span>Portions &amp; menu bisa berubah — cek menu di lokasi</span></div>
         </div>
-        <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Siliwangi%20Bowling%20Center%20Jl.%20Aceh%2066%20Bandung">
+        <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kedai%20Nyonya%20Rumah%20Jl.%20Naripan%2092c%20Bandung">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Buka lokasi
         </a>
       </div>
     </div>
 
-    <!-- 5 HIBURAN/FOTO -->
+    <!-- 5 NGOPI -->
     <div class="stop">
       <div class="dot">5</div>
       <div class="card">
         <div class="row-top">
-          <span class="time">16:30 – 17:45</span>
-          <span class="cat fun"><span class="led"></span>Hiburan &amp; Foto</span>
+          <span class="time">15:55 – 17:10</span>
+          <span class="cat coffee"><span class="led"></span>Ngopi</span>
         </div>
-        <h3>Upside Down World Bandung</h3>
-        <div class="area">Jl. H. Wasid No.31, Lebakgede, Coblong</div>
-        <p>Museum foto terbalik — rumah, kamar, sampai dapur dibuat terbalik untuk foto-foto seru. Tempat konten yang ringan, seru, dan hasil fotonya langsung beda dari biasanya.</p>
-        <div class="tags"><span class="tag">Museum foto</span><span class="tag">Spot foto</span><span class="tag">Indoor</span></div>
+        <h3>The Bonds</h3>
+        <div class="area">Kawasan Braga, Bandung</div>
+        <p>Ngopi sore dengan panorama keramaian Braga dari ketinggian. Ini momen “golden hour” rute ini — pas untuk segelas kopi sambil menikmati kota menjelang matahari turun.</p>
+        <div class="tags"><span class="tag">City view</span><span class="tag">Golden hour</span><span class="tag">Braga</span></div>
         <div class="meta">
-          <div class="row"><b>Estimasi tiket</b><span>± Rp50.000 – Rp100.000 / orang (cek harga terbaru)</span></div>
-          <div class="row"><b>Catatan</b><span>Siapkan kamera/HP dengan memori cukup</span></div>
+          <div class="row"><b>Viral</b><span>± 308 rb views di TikTok (“view dari atas”)</span></div>
+          <div class="row"><b>Estimasi</b><span>Rp40.000 – Rp80.000 / orang</span></div>
         </div>
-        <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Upside%20Down%20World%20Bandung%20Jl.%20H.%20Wasid%2031">
+        <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The%20Bonds%20Braga%20Bandung">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Buka lokasi
         </a>
       </div>
@@ -265,16 +262,16 @@ footer .src{margin-top:8px;font-size:12px;opacity:.8}
       <div class="dot">6</div>
       <div class="card">
         <div class="row-top">
-          <span class="time">18:00 – 19:00</span>
+          <span class="time">17:25 – 19:00</span>
           <span class="cat food"><span class="led"></span>Makan Malam</span>
         </div>
         <h3>Warung Sate Sidareja Pak Gino</h3>
         <div class="area">Jl. Sunda No.76, Merdeka, Sumur Bandung</div>
-        <p>Tutup hari dengan makan malam sate khas — pilihan tepat setelah aktivitas seharian. Letaknya di pusat kota, gampang dijangkau sebelum pulang.</p>
+        <p>Penutup hari: makan malam sate khas. Letaknya di pusat kota, gampang dijangkau sebelum pulang. Sisa waktu bisa dipakai santai tanpa buru-buru.</p>
         <div class="tags"><span class="tag">Sate</span><span class="tag">Makan malam</span><span class="tag">Pusat kota</span></div>
         <div class="meta">
           <div class="row"><b>Estimasi</b><span>Rp40.000 – Rp80.000 / orang</span></div>
-          <div class="row"><b>Alternatif</b><span>Paris Van Java food court kalau mau makan + bioskop</span></div>
+          <div class="row"><b>Alternatif</b><span>Ganti ke Pesona Kampung Sunda (Cisangkuy No.56) kalau mau Sunda lagi</span></div>
         </div>
         <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Warung%20Sate%20Sidareja%20Pak%20Gino%20Jl.%20Sunda%2076%20Bandung">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Buka lokasi
@@ -289,105 +286,72 @@ footer .src{margin-top:8px;font-size:12px;opacity:.8}
   <div class="tips">
     <h3>Sebelum berangkat</h3>
     <ul>
-      <li><b>Cek jam buka di Google Maps</b> hari itu — jam operasional bisa berubah, apalagi hari libur.</li>
-      <li><b>Ojol paling praktis.</b> Jarak antar stop 1–3 km; kalau bawa mobil, parkir di pusat kota &amp; Jl. Riau bisa susah.</li>
-      <li><b>Atur budget belanja.</b> Factory outlet &amp; mall paling gampang bikin kalap — tentukan batas sebelum masuk.</li>
-      <li><b>Bawa cash secukupnya</b> untuk warung/tempat hiburan yang belum tentu menerima kartu.</li>
-      <li><b>Cek tiket hiburan lebih dulu</b> (Upside Down World, bowling) — kadang ada paket atau promo hari kerja.</li>
+      <li><b>Cek jam buka di Google Maps</b> hari itu — jam operasional cafe bisa berubah, apalagi akhir pekan.</li>
+      <li><b>Ojol paling praktis.</b> Jarak antar stop 2–5 km; kalau bawa mobil, parkir di Dago, Naripan &amp; Braga bisa susah.</li>
+      <li><b>Jaga ritme kafein.</b> Tiga stop ngopi dalam sehari — sela dengan makan (sudah diatur di rute) dan minta air putih/decaf kalau mulai berdebar.</li>
+      <li><b>Bawa cash secukupnya</b> — sebagian kedai kecil belum tentu menerima kartu/QRIS.</li>
+      <li><b>Pesan makanan “untuk berdua”</b> di stop makan supaya tetap lega dan tidak kekenyangan sebelum lanjut ngopi.</li>
     </ul>
   </div>
 
   <!-- BUDGET -->
   <h2 class="sec-title">Estimasi Biaya per Orang</h2>
-  <p class="sec-sub">Angka perkiraan sebelum belanja pribadi; harga tiket &amp; menu bisa berubah.</p>
+  <p class="sec-sub">Perkiraan; harga menu bisa berubah dan tiap orang bisa pesan lebih ringan.</p>
   <div class="budget">
     <table>
       <thead><tr><th>Kegiatan</th><th>Perkiraan</th></tr></thead>
       <tbody>
-        <tr><td>1 · Belanja fashion (outlet Jl. Riau)</td><td>Rp0 – Rp300 rb+</td></tr>
-        <tr><td>2 · Makan siang (Bijan)</td><td>Rp40–80 rb</td></tr>
-        <tr><td>3 · Mall (BIP / DSE)</td><td>Rp0 – Rp200 rb</td></tr>
-        <tr><td>4 · Bowling (Siliwangi)</td><td>Rp40–80 rb</td></tr>
-        <tr><td>5 · Upside Down World (tiket)</td><td>Rp50–100 rb</td></tr>
-        <tr><td>6 · Makan malam (sate)</td><td>Rp40–80 rb</td></tr>
+        <tr><td>1 · Ngopi — Masagi Koffee</td><td>Rp50–75 rb</td></tr>
+        <tr><td>2 · Makan — Nasi Bancakan</td><td>Rp40–80 rb</td></tr>
+        <tr><td>3 · Ngopi — 1994 Coffee</td><td>Rp30–50 rb</td></tr>
+        <tr><td>4 · Makan — Kedai Nyonya Rumah</td><td>Rp50–100 rb</td></tr>
+        <tr><td>5 · Ngopi — The Bonds</td><td>Rp40–80 rb</td></tr>
+        <tr><td>6 · Makan malam — Sate Sidareja</td><td>Rp40–80 rb</td></tr>
         <tr><td>Transport ojol (6 titik)</td><td>Rp60–120 rb</td></tr>
       </tbody>
       <tfoot>
-        <tr><td>Tanpa belanja pribadi</td><td>± Rp230–380 rb</td></tr>
-        <tr><td>Kalau belanja (fashion + mall)</td><td>± Rp450 rb – Rp1 jt+</td></tr>
+        <tr><td>Total per orang</td><td>± Rp310–585 rb</td></tr>
       </tfoot>
     </table>
   </div>
 
   <!-- ALTERNATIF -->
   <h2 class="sec-title">Cadangan &amp; Alternatif</h2>
-  <p class="sec-sub">Kalau salah satu tempat penuh/tutup, atau mau ganti suasana — semuanya alamat asli.</p>
+  <p class="sec-sub">Kalau salah satu tempat penuh atau tutup — tinggal tukar dengan yang di bawah ini.</p>
   <div class="alt">
 
     <div class="alt-card">
-      <div class="zone">Mall lain</div>
-      <h4>Kalau mau mall berbeda</h4>
+      <div class="zone">Cadangan ngopi</div>
+      <h4>Cafe lain satu tema</h4>
       <ul>
-        <li>Paris Van Java — Jl. Sukajadi No.131-139 (bioskop + resto lengkap)</li>
-        <li>Trans Studio Mall — Jl. Gatot Subroto No.289</li>
-        <li>Cihampelas Walk — Jl. Cihampelas No.160</li>
-        <li>Braga CityWalk — Jl. Braga No.99-101</li>
-        <li>23 Paskal Shopping Center — Jl. Pasir Kaliki No.25-27</li>
+        <li>Paris Museum — Jl. Braga No.117 (industrial rustic)</li>
+        <li>Tiga Huruf 2.0 — tengah kota, viral di TikTok</li>
+        <li>Kopi Poka — Dago, book cafe (kopi mulai ± Rp20 rb)</li>
+        <li>Kilogram Cafe — 747 rb views di TikTok</li>
+        <li>Wheels Coffee Roaster — “the most viral cafe”</li>
+        <li>Makmur Jaya Coffee — Lengkong Besar (signature Kopi Apel)</li>
+        <li>Dartoyo Coffee — Jl. Naripan / Jl. Sumatera (pabrik kopi vintage)</li>
       </ul>
     </div>
 
     <div class="alt-card">
-      <div class="zone">Hiburan lain</div>
-      <h4>Kalau mau lebih seru</h4>
+      <div class="zone">Cadangan makan</div>
+      <h4>Tempat makan lain</h4>
       <ul>
-        <li>Trans Studio Bandung (theme park indoor) — Jl. Gatot Subroto No.289A (butuh 3–4 jam)</li>
-        <li>Museum Mainan — Jl. Sunda No.39 (dekat rute)</li>
-        <li>Taman Sejarah Bandung — Jl. Aceh No.53</li>
-        <li>Dancing Fountain — area Kebonwaru</li>
-      </ul>
-    </div>
-
-    <div class="alt-card">
-      <div class="zone">Fashion lain</div>
-      <h4>Factory outlet tambahan</h4>
-      <ul>
-        <li>Rumah Mode — Jl. Dr. Setiabudi No.41 (paling besar)</li>
-        <li>Episode Fashion House — Jl. Ir. H. Juanda No.125</li>
-        <li>Cargo FO — Jl. Diponegoro No.30</li>
-        <li>Anakecil FO — Jl. Hayam Wuruk No.32</li>
-        <li>Paberik Badjoe — Jl. Soekarno-Hatta No.573</li>
-      </ul>
-    </div>
-
-    <div class="alt-card">
-      <div class="zone">Makan lain</div>
-      <h4>Kuliner cadangan</h4>
-      <ul>
-        <li>Warung Taburai — Jl. Naripan No.99</li>
-        <li>Kedai Nyonya Rumah — Jl. Naripan No.92c</li>
+        <li>Pesona Kampung Sunda — Cisangkuy No.56 (Sunda)</li>
+        <li>RM Alas Daun — Jl. Citarum No.34</li>
         <li>Dapoer Pandan Wangi — Jl. Patuha No.38</li>
-        <li>Pesona Kampung Sunda — Cisangkuy No.56</li>
-        <li>Nasi Bancakan — Jl. Diponegoro No.25</li>
+        <li>Warung Taburai — Jl. Naripan No.99</li>
+        <li>Bijan Restoran Nusantara — Jl. Jawa No.54</li>
         <li>Toko Bubur DPR (Bubur Dibawah Pohon Rindang) — kawasan Asia-Afrika</li>
-      </ul>
-    </div>
-
-    <div class="alt-card">
-      <div class="zone">Sisipkan kopi</div>
-      <h4>Kalau mau 1 stop ngopi</h4>
-      <ul>
-        <li>Masagi Koffee — Jl. Gunung Kareumbi (Ciumbuleuit)</li>
-        <li>Paris Museum — Jl. Braga No.117</li>
-        <li>1994 Coffee &amp; Creative Space — area Dago</li>
-        <li>The Bonds — kawasan Braga (city view)</li>
       </ul>
     </div>
 
   </div>
 
   <footer>
-    <p>Itinerary sehari · 6 stop · 10:00–19:00 · Bandung</p>
-    <p class="src">Nama &amp; alamat tempat diambil dari data Google Places (via Panggil AI). Jam buka, harga menu, dan harga tiket adalah <b>perkiraan</b> — selalu cek ulang di Google Maps sebelum berangkat.</p>
+    <p>Itinerary ngopi &amp; makan · 6 stop · 10:00–19:00 · Bandung</p>
+    <p class="src">Sebagian alamat diambil dari data Google Places (via Panggil AI); yang lain ditautkan lewat pencarian peta. <b>Jam buka dan harga adalah perkiraan</b> — selalu cek ulang di Google Maps sebelum berangkat.</p>
   </footer>
 
 </div>
